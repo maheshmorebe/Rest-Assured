@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Mahesh",
+      "location": "India",
+      "phone": "1234567890",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Kim",
+      "location": "US",
+      "phone": "1232367890",
+      "courses": [
+        "C++",
+        "NodeJS"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Pritesh",
+      "location": "Sangli",
+      "phone": "1232361890",
+      "courses": [
+        "API Creation",
+        "Postman"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Pritam",
+      "location": "Mumbai",
+      "phone": "1232232450",
+      "courses": [
+        "Dot Net",
+        "TestNG"
+      ]
+    }    
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "store": {
+    "book": [
+      {
+        "id": 1,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "price": 299,
+        "available": true,
+        "genre": "Fiction",
+        "publishedYear": 1925
+      },
+      {
+        "id": 2,
+        "title": "1984",
+        "author": "George Orwell",
+        "price": 249,
+        "available": false,
+        "genre": "Dystopian",
+        "publishedYear": 1949
+      },
+      {
+        "id": 3,
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "price": 499,
+        "available": true,
+        "genre": "Science",
+        "publishedYear": 1988
+      },
+      {
+        "id": 4,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "price": 350,
+        "available": true,
+        "genre": "Classic",
+        "publishedYear": 1960
+      },
+      {
+        "id": 5,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "price": 275,
+        "available": true,
+        "genre": "Philosophical Fiction",
+        "publishedYear": 1988
+      },
+      {
+        "id": 6,
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "price": 550,
+        "available": true,
+        "genre": "History",
+        "publishedYear": 2011
+      },
+      {
+        "id": 7,
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "price": 320,
+        "available": false,
+        "genre": "Classic",
+        "publishedYear": 1951
+      },
+      {
+        "id": 8,
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "price": 400,
+        "available": true,
+        "genre": "Romance",
+        "publishedYear": 1813
+      }
+    ]
+  }
+}

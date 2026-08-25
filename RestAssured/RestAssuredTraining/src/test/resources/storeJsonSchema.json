@@ -1,0 +1,59 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Welcome6",
+    "definitions": {
+        "Welcome6": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "book": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Book"
+                    }
+                }
+            },
+            "required": [
+                "book"
+            ],
+            "title": "Welcome6"
+        },
+        "Book": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "id": {
+                    "type": "integer"
+                },
+                "title": {
+                    "type": "string"
+                },
+                "author": {
+                    "type": "string"
+                },
+                "price": {
+                    "type": "integer"
+                },
+                "available": {
+                    "type": "boolean"
+                },
+                "genre": {
+                    "type": "string"
+                },
+                "publishedYear": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+                "author",
+                "available",
+                "genre",
+                "id",
+                "price",
+                "publishedYear",
+                "title"
+            ],
+            "title": "Book"
+        }
+    }
+}
